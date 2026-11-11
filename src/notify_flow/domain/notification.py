@@ -17,4 +17,3 @@ class Notification:
     channel: Channel
     recipient: str
     tags: list[str] = field(default_factory=list)
-
