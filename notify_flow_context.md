@@ -201,6 +201,15 @@ ADRs (14 planned), published load-test numbers, failure-injection demo, one-comm
 - notify_flow_context.md kept out of repo via .git/info/exclude
 - Status: 8 tests pass; next is Lesson 4 (FastAPI request lifecycle + Depends)
 
+### Day 4 (2026-11-17): Week 1, Lesson 4 (FastAPI request lifecycle + Depends)
+
+- Lesson 4 done: request lifecycle, Depends, yield deps, dependency_overrides
+- Check questions still owed (Day 3 three + Day 4 three), learner answers later
+- Created core/config.py (Settings, lru_cache get_settings), api/deps.py (SettingsDep), api/health.py (/health), main.py (create_app)
+- Created tests/unit/test_health.py (ok, settings override, 405)
+- Fixed Pylance "import fastapi couldn't be resolved": select .venv interpreter
+- Status: next is Day 5 (SQLAlchemy 2.0 async sessions) after checks answered
+
 ## important decision
 
 caveman mode should always be activated

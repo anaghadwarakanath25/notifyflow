@@ -4,11 +4,12 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_prefix="NOTIFY_FLOW_", env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(env_file=".env", env_prefix="NOTIFY_", extra="ignore")
 
     app_name: str = "notify_flow"
-    environment: str = "local"
     version: str = "0.1.0"
+    environment: str = "local"
+    database_url: str = "postgresql+asyncpg://notify:notify@localhost:5432/notify"
 
 
 @lru_cache
