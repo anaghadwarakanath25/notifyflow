@@ -1,7 +1,7 @@
 """create tenants table
 
 Revision ID: d9e50060cf34
-Revises: 
+Revises:
 Create Date: 2026-12-04 22:05:16.758165
 
 """
