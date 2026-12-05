@@ -10,6 +10,11 @@ class Settings(BaseSettings):
     version: str = "0.1.0"
     environment: str = "local"
     database_url: str = "postgresql+asyncpg://notify:notify@localhost:5432/notify"
+    redis_url: str = "redis://localhost:6379/0"
+    smtp_host: str = "localhost"
+    smtp_port: int = 1025
+    log_level: str = "INFO"
+    log_json: bool = False
 
 
 @lru_cache
