@@ -7,6 +7,7 @@ from redis.asyncio import Redis
 from notify_flow.api.health import router as health_router
 from notify_flow.api.middleware import request_context_middleware
 from notify_flow.core.config import get_settings
+from notify_flow.core.errors import register_exception_handlers
 from notify_flow.core.logging import configure_logging
 from notify_flow.db.session import create_engine, create_sessionmaker
 
@@ -30,6 +31,7 @@ def create_app() -> FastAPI:
     settings = get_settings()
     configure_logging(settings.log_level, settings.log_json)
     app.middleware("http")(request_context_middleware)
+    register_exception_handlers(app)
     return app
 
 
